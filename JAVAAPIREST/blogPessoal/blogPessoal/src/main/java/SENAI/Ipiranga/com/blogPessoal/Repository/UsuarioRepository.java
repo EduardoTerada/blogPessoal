@@ -11,9 +11,9 @@ import SENAI.Ipiranga.com.blogPessoal.Model.Usuario;
 @Repository
 
 public interface UsuarioRepository extends JpaRepository <Usuario,Long>{
-	public List<Usuario>FindAllByNomeContainingIgnoreCase(String nome);
-	public Optional<Usuario>FindByUsuarioAndSenha(String usuario,String senha);
-	public Optional<Usuario>FindByUsuario(String Usuario);
+	public List<Usuario>findAllByNomeContainingIgnoreCase(String nome);
+	public Optional<Usuario>findByUsuarioAndSenha(String usuario,String senha);
+	public Optional<Usuario>findByUsuario(String Usuario);
 	
 
 }
