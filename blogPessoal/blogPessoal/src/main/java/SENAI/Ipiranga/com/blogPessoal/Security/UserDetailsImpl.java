@@ -8,23 +8,23 @@ import org.springframework.security.core.userdetails.UserDetails;
 
 import SENAI.Ipiranga.com.blogPessoal.Model.Usuario;
 
-public class UserDetailsImpl implements UserDetails{
+public class UserDetailsImpl implements UserDetails{// criacao de classe e implementação do springboot
 	private static final long serialVersionUID =1L;
 	
-	private String userName;
-	private String password;
-	private List<GrantedAuthority> authorities;
+	private String userName;//atributo
+	private String password;//atributo
+	private List<GrantedAuthority> authorities;//atributo lista de permissoes
 	 
 	public UserDetailsImpl(Usuario user) {
 		this.userName = user.getUsuario();
 		this.password = user.getSenha();
 		
 	}
-	public UserDetailsImpl() {}
+	public UserDetailsImpl() {}//sobrecarga
 	
 	@Override
 	public Collection<? extends GrantedAuthority> getAuthorities() {
-		// TODO Auto-generated method stub
+		// extends herda 
 		return null;
 	}
 	@Override
