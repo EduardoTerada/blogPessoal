@@ -45,7 +45,7 @@ public class UsuarioController {
 	}
 	
 	@PostMapping ("/logar")
-	public ResponseEntity<UsuarioLogin>autenticationEntity(@RequestBody Optional<UsuarioLogin>user){
+	public ResponseEntity<UsuarioLogin> autentication(@RequestBody Optional<UsuarioLogin>user){
 		return usuarioService.Logar(user).map(resp->ResponseEntity.ok(resp))
 				.orElse(ResponseEntity.status(HttpStatus.UNAUTHORIZED).build());
 	}
